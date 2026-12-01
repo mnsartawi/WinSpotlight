@@ -120,10 +120,36 @@
   * {
     @apply border-border outline-ring/50;
     }
+  *,
+  *::before,
+  *::after {
+    margin: 0;
+    padding: 0;
+  }
+  * {
+    scrollbar-width: none;
+  }
+  *::-webkit-scrollbar {
+    display: none;
+  }
+  html,
   body {
-    @apply bg-background text-foreground;
+    overflow: hidden;
+  }
+  body {
+    @apply text-foreground;
+    margin: 0;
+    background-color: transparent;
+    }
+  html {
+    margin: 0;
+    background-color: transparent;
     }
   html {
     @apply font-sans;
     }
+}
+html {
+    -webkit-user-select: none;
+    user-select: none;
 }
